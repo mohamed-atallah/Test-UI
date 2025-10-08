@@ -1,0 +1,43 @@
+{
+  "project": {
+    "name": "Phone Auth Example",
+    "environment": "staging"
+  },
+  "environments": {
+    "staging": {
+      "baseUrl": "https://staging.example.com"
+    }
+  },
+  "authentication": {
+    "method": "phone",
+    "loginUrl": "/auth/login",
+    "otpRequired": true,
+    "otpUrl": "/auth/verify-otp",
+    "dashboardUrl": "/dashboard"
+  },
+  "pages": [
+    {
+      "name": "login",
+      "url": "/auth/login",
+      "designImage": "login-design.png",
+      "skipAuth": true
+    },
+    {
+      "name": "otp",
+      "url": "/auth/verify-otp",
+      "designImage": "otp-design.png",
+      "skipAuth": true
+    },
+    {
+      "name": "dashboard",
+      "url": "/dashboard",
+      "designImage": "dashboard-design.png"
+    }
+  ],
+  "testing": {
+    "threshold": 0.05,
+    "pixelmatchThreshold": 0.1,
+    "captureScreenshotOnFailure": true,
+    "retries": 2
+  }
+}

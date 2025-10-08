@@ -1,0 +1,12 @@
+{
+  "login": {
+    "phone": {
+      "phoneInput": "input[type='tel'], input[name='phone']",
+      "submitButton": "button[type='submit']"
+    }
+  },
+  "otp": {
+    "inputs": "input[type='number'][aria-label*='OTP']",
+    "submitButton": "button[type='submit']"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "project": {
+    "name": "Email Auth Example",
+    "environment": "staging"
+  },
+  "environments": {
+    "staging": {
+      "baseUrl": "https://staging.example.com"
+    },
+    "production": {
+      "baseUrl": "https://example.com"
+    }
+  },
+  "authentication": {
+    "method": "email",
+    "loginUrl": "/login",
+    "otpRequired": false,
+    "dashboardUrl": "/dashboard"
+  },
+  "pages": [
+    {
+      "name": "login",
+      "url": "/login",
+      "designImage": "login-design.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "skipAuth": true
+    },
+    {
+      "name": "dashboard",
+      "url": "/dashboard",
+      "designImage": "dashboard-design.png"
+    },
+    {
+      "name": "profile",
+      "url": "/profile",
+      "designImage": "profile-design.png"
+    }
+  ],
+  "testing": {
+    "threshold": 0.05,
+    "pixelmatchThreshold": 0.1,
+    "captureScreenshotOnFailure": true,
+    "retries": 2
+  }
+}

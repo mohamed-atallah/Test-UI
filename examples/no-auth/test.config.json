@@ -1,0 +1,47 @@
+{
+  "project": {
+    "name": "No Auth Example (Public Pages)",
+    "environment": "production"
+  },
+  "environments": {
+    "production": {
+      "baseUrl": "https://example.com"
+    }
+  },
+  "authentication": {
+    "method": "none"
+  },
+  "pages": [
+    {
+      "name": "homepage",
+      "url": "/",
+      "designImage": "homepage-design.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "name": "about",
+      "url": "/about",
+      "designImage": "about-design.png"
+    },
+    {
+      "name": "contact",
+      "url": "/contact",
+      "designImage": "contact-design.png"
+    },
+    {
+      "name": "pricing",
+      "url": "/pricing",
+      "designImage": "pricing-design.png",
+      "waitForSelector": ".pricing-table"
+    }
+  ],
+  "testing": {
+    "threshold": 0.05,
+    "pixelmatchThreshold": 0.1,
+    "captureScreenshotOnFailure": true,
+    "retries": 2
+  }
+}

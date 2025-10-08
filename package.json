@@ -1,0 +1,37 @@
+{
+  "name": "visual-regression-framework",
+  "version": "2.0.0",
+  "description": "Dynamic visual regression testing framework - configure once, test any UI",
+  "scripts": {
+    "setup": "ts-node scripts/setup-wizard.ts",
+    "test": "playwright test",
+    "test:staging": "TEST_ENVIRONMENT=staging playwright test",
+    "test:production": "TEST_ENVIRONMENT=production playwright test",
+    "test:local": "TEST_ENVIRONMENT=local playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "validate-selectors": "ts-node scripts/validate-selectors.ts",
+    "clean": "rm -f screenshots/*.png reports/*.txt auth/storageState.json"
+  },
+  "keywords": [
+    "playwright",
+    "visual-regression",
+    "testing",
+    "figma"
+  ],
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "@types/pixelmatch": "^5.2.6",
+    "@types/pngjs": "^6.0.5",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.0"
+  }
+}

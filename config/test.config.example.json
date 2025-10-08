@@ -1,0 +1,57 @@
+{
+  "project": {
+    "name": "My Visual Testing Project",
+    "environment": "staging"
+  },
+  "environments": {
+    "staging": {
+      "baseUrl": "https://staging.example.com",
+      "apiUrl": "https://api-staging.example.com"
+    },
+    "production": {
+      "baseUrl": "https://example.com",
+      "apiUrl": "https://api.example.com"
+    },
+    "local": {
+      "baseUrl": "http://localhost:3000",
+      "apiUrl": "http://localhost:4000"
+    }
+  },
+  "authentication": {
+    "method": "email",
+    "loginUrl": "/auth/login",
+    "otpRequired": false,
+    "otpUrl": "/auth/verify-otp",
+    "dashboardUrl": "/dashboard",
+    "logoutUrl": "/auth/logout"
+  },
+  "pages": [
+    {
+      "name": "login",
+      "url": "/auth/login",
+      "designImage": "login-design.png",
+      "viewport": {
+        "width": 1512,
+        "height": 982
+      },
+      "waitForSelector": "input[type='email']",
+      "skipAuth": true
+    },
+    {
+      "name": "dashboard",
+      "url": "/dashboard",
+      "designImage": "dashboard-design.png",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ],
+  "testing": {
+    "threshold": 0.05,
+    "pixelmatchThreshold": 0.1,
+    "captureScreenshotOnFailure": true,
+    "retries": 2,
+    "timeout": 120000
+  }
+}

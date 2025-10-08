@@ -1,0 +1,26 @@
+{
+  "login": {
+    "phone": {
+      "phoneInput": "input[name='phone'], input[type='tel']",
+      "submitButton": "button[type='submit']"
+    },
+    "email": {
+      "emailInput": "input[type='email'], input[name='email']",
+      "passwordInput": "input[type='password'], input[name='password']",
+      "submitButton": "button[type='submit']"
+    },
+    "username": {
+      "usernameInput": "input[name='username']",
+      "passwordInput": "input[type='password'], input[name='password']",
+      "submitButton": "button[type='submit']"
+    }
+  },
+  "otp": {
+    "inputs": "input[type='number'][aria-label*='OTP'], input[type='text'][placeholder*='OTP']",
+    "submitButton": "button[type='submit'], button:has-text('Verify')"
+  },
+  "dashboard": {
+    "userMenu": "[data-testid='user-menu']",
+    "logoutButton": "[data-testid='logout-button']"
+  }
+}
